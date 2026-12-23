@@ -39,7 +39,8 @@ To stop a deployment that is still queued, use `cancel_deployment`. If a free pr
    variables rather than copying values.
    For passwords the app just needs to exist, use `generate_secrets` in `add_service`: you never see them.
 6. **Deploy and verify** with steps 2 to 6 above. Then `add_domain`: a generated one, or the user's own. For their own,
-   `check_domain` gives the DNS record they have to set.
+   `check_domain` gives the DNS record they have to set. For a database, offer `schedule_backup`: a daily backup at an
+   hour in UTC.
 
 If creating is refused, the key is Read only or limited to some projects. The user has to sign in again and approve
 Deploy for all projects.
