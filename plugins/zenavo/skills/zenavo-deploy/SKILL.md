@@ -22,6 +22,7 @@ Use the `zenavo` MCP tools. If they are missing or say "not signed in", follow t
    `1/1`) and not restarting. Give the user the service's public URL if it has one. If the job failed or a service
    is not ready, switch to the zenavo-debug skill.
 
+To have pushes to its GitHub branch deploy a service, or to stop that, use `set_auto_deploy`.
 To stop a deployment that is still queued, use `cancel_deployment`. If a free project is asleep, `wake_project` starts it.
 
 ## Set up a new project
