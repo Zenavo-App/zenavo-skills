@@ -32,6 +32,9 @@ Then propose the smallest fix:
 
 - a code or Dockerfile change in their repository: make it there, then deploy with the zenavo-deploy skill;
 - a missing or wrong environment variable: use the zenavo-env skill;
+- a wrong start command, port, root directory, health check or memory limit: `get_service_settings` shows them, and
+  `update_service` or `set_port` changes them;
+- a service the crash limit suspended: fix the cause, then `resume_service`;
 - the newest deployment broke something that worked before: offer the zenavo-rollback skill.
 
 Ask before any change. If the key's permission refuses something, tell the user rather than looking for a way
