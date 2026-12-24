@@ -25,10 +25,14 @@ zenavo-mcp login
 
 Explain what happens: a code appears, the Zenavo console opens, they check the code and approve. On that page
 they choose the permission (Read only, or Deploy to also deploy and change configuration) and should limit the key to
-the projects you will work on. Never run `zenavo-mcp login` yourself and never ask the user to paste an API key into
+the projects you will work on. To create new projects, the key needs Deploy for all projects. Never run `zenavo-mcp login` yourself and never ask the user to paste an API key into
 the conversation.
+
+If they cannot install a program, they can connect to the server Zenavo hosts instead:
+`claude mcp add --transport http zenavo-hosted https://zenavo.app/mcp`, then `/mcp` to sign in. It has the same tools.
 
 ## 3. Reconnect
 
 After installing or signing in, the user may need to restart Claude Code (or run `/mcp` to reconnect the `zenavo`
-server). Then call the `whoami` tool to confirm the account and permission, and continue with what they asked.
+server). Tools such as `create_project` missing from an otherwise working server mean an old `zenavo-mcp`: the user
+should install the newest release. Then call the `whoami` tool to confirm the account and permission, and continue with what they asked.
